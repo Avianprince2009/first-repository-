@@ -1,0 +1,24 @@
+.container {
+    width: 700px;
+    overflow: hidden;
+    border: 2px saddlebrown solid;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    animation: spin 5s infinite linear;
+    transition: 500s ease-in-out;
+}
+
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+
+    to {
+        translate: -100%;
+        }
+    }

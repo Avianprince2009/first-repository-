@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(wallpaper_humankind_01_2560x1440.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background-color: #0d1422;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.logo a:hover {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #cfd0d3;
+    font-weight: bold;
+}
+
+.banner {
+    font-size: 40px;
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #cfd0d3;
+}
+
+.banner:hover {
+    color: white;
+}
+
+.signup {
+    background-color: #0d1422;
+    color: #cfd0d3;
+}
+
+.signup:hover {
+    color: black;
+    background-color: #ffffff6d;
+}
+
+button {
+    padding: 12px;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    outline: none;
+    font-weight: bolder;
+    border: none;
+    background-color: #cfd0d3;
+}
+
+button:hover {
+    background-color: white;
+}
+
+main {
+    margin-top: 200px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.poscon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.poster {
+    width: 300px;
+}
+
+.buy {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.now {
+    background: transparent;
+    border: 1px solid white;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+}
+
+.now:hover {
+    background-color: white;
+    color: black;
+}
+
+section {
+    margin-top: 200px;
+    background-color: #0d1422;
+    border-top: 5px solid white;
+    color: white;
+    padding: 50px;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mantext {
+    display: block;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.videoflex {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    margin-right: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.videoflex div {
+    width: 200px;
+}
+
+video {
+    width: 200px;
+    border-radius: 15px;
+}
+
+.sectwo {
+    background-image: url(human\ bg.jpg);
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 50px;
+}
+
+.sectext {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+ul{
+    list-style-type: none;
+    line-height: 25px;
+}
+
+.blubun {
+    margin-top: 10px;
+    width: 200px;
+    height: 50px;
+    background: #0d1422;
+    color: white;
+    font-size: 15px;
+}
+
+.blubun:hover {
+    background: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+.sectree {
+    background-image: url(world.jpg);
+    color: white;
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-evenly;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.Program {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.lastbon {
+    width: 200px;
+    height: 70px;
+    font-size: 20px;
+}
+
+.lastbon:hover {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.media {
+    background-color: #0d1422;
+    color: white;
+    display: grid;
+    padding: 10px;
+}
+
+.mediabut {
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+     width: 970px; 
+}
+
+.mbu {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.mbu:hover {
+    color: black;
+}
+
+
+.mediagrid img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+.mediagrid {
+    padding: 20px;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+.pic1 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+}
+
+.pic2 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.carousel {
+    background-image: url(animation.jpg);
+    color: white;
+    background-position: center;
+    background-size: cover;
+    padding: 6px;
+    text-align: center;
+    font-size: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel:hover {
+    cursor: grab;
+}
+
+.carousel div {
+    animation: float 12s infinite 1s;
+    transition: 2s ease-in-out;
+    position: absolute;
+    opacity: 0;
+}
+
+@keyframes float {
+    0% {
+        opacity: 0;
+    }
+      15% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+    .carousel div:nth-child(1) {
+    animation-delay: 4s;
+}
+
+.carousel div:nth-child(2) {
+    animation-delay: 7s;
+}
+
+.carousel div:nth-child(3) {
+    animation-delay: 10s;
+}
+
+.games {
+    background-image: url(game.jpg);
+    background-size: cover;
+    padding: 50px;
+}
+
+.games img {
+    width: 500px;
+}
+
+.gamep {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.gameb button {
+   border: 1px solid white;
+   background: transparent;
+   border-radius: 5px;
+   color: white;
+}
+
+.gameb button:hover {
+    background: white;
+    color: black;
+}
+
+@media (max-width: 1040px) {
+    .logo {
+        display: none;
+    }
+    
+    .poscon img{
+        width: 200px;
+    }
+
+    .videoflex {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sectwo {
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sectree {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+

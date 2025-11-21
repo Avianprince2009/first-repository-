@@ -1,0 +1,17 @@
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    transform: rotate(180deg) translateY(-200px);
+}
+
+.box2 {
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+.box2:hover {
+    transform: translatex(50px);
+    transition-duration: 2s;
+}

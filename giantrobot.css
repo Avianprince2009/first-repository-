@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #201313;
+}
+
+img{
+    width: 200px;
+}
+
+header{
+    background-color: #201313;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+}
+
+a{
+   text-decoration: none;
+   font-size: 20px;
+   color: white; 
+}
+
+a:hover{
+    color: yellow;
+}
+
+header button{
+    margin-left: 200px;
+    color: white;
+    background-color: #e03131;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    border: none;
+    border-radius: 25px;
+}
+
+main{
+    margin-left: 100px;
+    margin-top: 50px;
+    color: white;
+}
+
+.first-text{
+    font-size: 30px;
+}
+
+.sectex{
+    font-size: 30px;
+}
+
+.tb{
+    text-decoration: underline;
+}
+
+.btn{
+    margin-left: 20px;
+    padding: 20px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 27px;
+    font-size: 15px;
+}
+
+.btn:hover{
+    background: #ffc726;
+}
+
+.btn1{
+    font-size: 15px;
+    color: white;
+    border-radius: 27px;
+    margin-left: 20px;
+    background: #ffc726;
+    border: 1px solid white;
+    padding: 20px;
+}
+
+.btn1:hover{
+    background: transparent;
+}
+
+.Niche{
+    margin-top: 20px;
+}
+
+.qoutes{
+    margin-top: 20px;
+    font-size: 20px;
+}
